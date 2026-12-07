@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 707.53">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f53;
+      }
+
+      .cls-2 {
+        fill: #fff;
+        font-family: CourierNewPS-BoldMT, 'Courier New';
+        font-size: 405px;
+        font-weight: 700;
+      }
+    </style>
+  </defs>
+  <circle class="cls-1" cx="300" cy="300" r="300"/>
+  <text class="cls-2" transform="translate(54.05 419.8)"><tspan x="0" y="0">NV</tspan></text>
+</svg>
