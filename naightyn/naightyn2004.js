@@ -46,6 +46,7 @@ let naightyn2004 = [
         "jeeaghitEr": true
     },
     {
+        "caslys": "caslyssyn/sky-diver.webp",
         "daayt": "Wed Jan 28 2004",
         "ennym": "MANXMAN SET TO BREAK SKY DIVING RECORD",
         "foEnnym": "Mr \u2585\u2585\u2585 will have to do one jump every 2.4 minutes.",
