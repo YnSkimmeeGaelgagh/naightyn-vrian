@@ -183,5 +183,153 @@ let naightyn2004 = [
         "id": "#104-11",
         "lhuirid": 90,
         "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Mar 03 2004",
+        "ennym": "ISLAND IS ECONOMICALLY BUOYANT",
+        "foEnnym": "However, \u2585\u2585\u2585\u2585\u2585\u2585 criticised the failure to address the wages deficit.",
+        "gaelg": [
+            "Coardail rish Eaghtyrane Choonseil ny Sheshaghtyn-Keirdee, \u2585\u2585\u2585\u2585\u2585\u2585, ta tarmaynys Vannin foast breeoil. As eshyn loayrt riyr ec y çhaglym cadjin bleinoil jeh Sheshaght-Cheirdee ny h-Obbreeyn Arraghey as Obbreeyn Cadjin, dooyrt eh nagh row yn ablid dy haraghey yn vea jeh sleih-obbree as jeusyn lesh çheet-stiagh injil ny soit, nagh row eh rieau ny share.",
+            "Agh ren eh cremmey yn Reiltys son failleil dy chooilleeney gialdyn va jeant echey dy ghellal rish faill injil, as dy ghellal rish meechorrymid ayns slattyssyn sheshoil, myr v'eh gra rish, eddyr Mannin as y Reeriaght Unnaneyssit."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-12",
+        "lhuirid": 85,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Mar 03 2004",
+        "ennym": "FIGHTING ANTI-SOCIAL BEHAVIOUR",
+        "foEnnym": "An Onchan commissioner is calling for the local authority and the police to join forces.",
+        "gaelg": [
+            "Ta barrantagh ayns Kione Droghad shirrey er y lught-reill ynnydagh as ny meoiryn-shee ad dy obbraghey ry cheilley, dy ghellal rish drogh ymmyrkey-bea syn ard.",
+            "\u2585\u2585\u2585\u2585\u2585\u2585, eear-veoir-shee, v'eh loayrt ec y çhaglym meeoil jeh Barrantee Chione Droghad.",
+            "Loayr eh lurg da ny meoiryn-shee v'er ghra dy beagh ad cur bree da possan dy reillyn ry hoi reirey oardaghyn drogh ymmyrkey-bea."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-13",
+        "lhuirid": 57,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Mar 03 2004",
+        "ennym": "SCHOOL CHILDREN PLANT TREES",
+        "foEnnym": "The project is supported by Malew Parish Commissioners.",
+        "gaelg": [
+            "Ta possan dy phaitçhyn-scoill ayns Balley Sallagh er nobbraghey dy haraghey yn ynnyd-chloie oc. Ta ny h-ynseydee er chur cooney dy hoiaghey mysh daa cheead billey ayns boayl follym çheu-mooie jeh Balley Sallagh va currit da aeglagh y valley beg ec miallagh ynnydagh.",
+            "Ta'n çhalee goll er pohlldal liorish Barrantee Skylley Malew. Hannah,t'adsyn er hroggal pairk son paitçhyn aegey ec Faaie Craine. Y",
+            "Lhiass-Chaairliagh \u2585\u2585\u2585\u2585\u2585\u2585, t'eh gra dy vel ad kiarail jannoo yn boayl ny chemmyrk da paitçhyn."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-14",
+        "lhuirid": 75,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Mar 17 2004",
+        "ennym": "BUYING-TO-LET CREATING HIGHER HOUSE PRICES",
+        "foEnnym": "\u2585\u2585\u2585\u2585\u2585\u2585 says a significant number of people in the Isle of Man buy houses in order to let them.",
+        "gaelg": [
+            "Coardail rish \u2585\u2585\u2585\u2585\u2585\u2585, oltey jeh'n Chiare as Feed son Rosien, ta ymmodee thieyn ayns Balley Chashtal lesh daa lught-thie.",
+            "Ta Mainshtyr \u2585\u2585\u2585 gra dy vel shoh soilshaghey dy vel sleih dy liooar ayns Mannin kionnaghey thieyn cour soiaghey ad, ga dy vel y Tashtey gra dy lajer nagh vel doilleeid ayn.",
+            "T'eh gra nagh vel y cliaghtey anleighalagh, agh t'eh boirit dy vel sleih oddys fordrail kionnaghey ny shlee na un thie, dy vel ad gyrjaghey ny priosyn jeh thieyn."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-15",
+        "lhuirid": 76,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Mar 17 2004",
+        "ennym": "RADIO DEBATE",
+        "foEnnym": "There'll be an emergency debate in Tynwald on the issuing of radio licences.",
+        "gaelg": [
+            "Bee resoonaght gear-cheim (emergency) ayns Tinvaal moghrey jiu mychione yn Oaseirys Çhellinsh as ad cur magh kiedyn-radio.",
+            "Ren olteynyn Tinvaal pohlldal treealtys veih \u2585\u2585\u2585\u2585\u2585\u2585, oltey jeh'n Chiare as Feed son Doolish Twoaie, ta briaght feyshtyn mychione strateyshyn Oaseirys oddagh leeideil gys cur magh tooilley kiedyn-creeley.",
+            "T'eh goaill rish dy noddagh polasee yn Oaseirys cur lesh foays son y lught-eaishtagh, agh t'eh boirit dy noddagh eh jannoo assee argidoil da stashoonyn t'ayn nish. Chammah as shen, t'eh credjal dy noddagh eh jannoo assee mooar as beayn da'n jeadys-radio ayns Mannin."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-16",
+        "lhuirid": 85,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Mar 17 2004",
+        "ennym": "WARNING TO BLOOD DONORS",
+        "foEnnym": "People who've received a blood transfusion in the past 25 years will now be banned from being a donor in the Island.",
+        "gaelg": [
+            "Sleih hooar caghlaa-folley ayns ny queig bleeaney as feed hie shaghey, cha bee ad lowit dy chur fuill syn Ellan nish. Ta shoh geiyrt er yn oardagh cheddin sy Reeriaght Unnaneyssit, kyndagh rish aggle roish y sorçh dooinnoil jeh Gorley ny Booaghyn Keoi.",
+            "My t'ou geearree ve dty hoyrtyssagh-folley, yllee er Thie-Lheihys Noble,650 637.",
+            "Y Fer-lhee \u2585\u2585\u2585\u2585\u2585\u2585, Patoayllee Clinicoil Coyrlee ec Thie-Lheihys Noble, t'eh cur coyrle da sleih hooar caghlaa-folley."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-17",
+        "lhuirid": 67,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Mar 17 2004",
+        "ennym": "LONG-WAVE RADIO COULD HAVE LICENCE REVOKED",
+        "foEnnym": "A new long-wave radio station could have its licence revoked if it fails to meet certain conditions.",
+        "gaelg": [
+            "Stashoon-radio noa tonn liauyr, oddagh ad tayrn erash e chied, mannagh vel conaantyn ennagh goll er cooilleeney. Ta Creeley Eddyrashoonagh Ellan Vannin jerkal lunney stashoon soit ec Rhumsaa ayns y daa vee yeig shoh çheet. T'ad kiarail roshtyn lught-eaishtagh sy Reeriaght Unnaneyssit as Nerin.",
+            "Agh dooyrt yn Ard-Shirveishagh \u2585\u2585\u2585\u2585\u2585\u2585 rish Tinvaal dy row eh cur twoaie da'n resoonaght mychione y chooish. Dooyrt eshyn dy noddagh yn Oaseirys Çhellinsh tayrn erash y kied dy jinnagh Creeley Eddyrashoonagh Ellan Vannin failleil dy roshtyn y lught-eaishtagh kiarit echey.",
+            "Dooyrt eh myrgeddin dy nee conaant jeh'n chied dy row yn colught soilshaghey dy row argid dy liooar echey."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-18",
+        "lhuirid": 97,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Mar 17 2004",
+        "ennym": "VILLA COSTS TO RATEPAYERS",
+        "foEnnym": "The issue was raised in Tynwald by \u2585\u2585\u2585\u2585\u2585\u2585.",
+        "gaelg": [
+            "Cha jean Co-chorp Ghoolish gra cre'n costys haink orroosyn ta geeck keeshyn ynnydagh Ghoolish kyndagh rish aggyrt y valley son lhiasagh (recompense) lurg da'n Reiltys v'er ngeddyn shellooderaght y Villa Marina. Va'n chooish er ny troggal ayns Tinvaal liorish \u2585\u2585\u2585\u2585\u2585\u2585, oltey jeh'n Choonseil Slattyssagh. V'eh geearree feddyn magh quoi hug coyrle da'n Cho-chorp mychione y chooish, costys yn aggyrt, as myn-reddyn mychione ny costyssyn.",
+            "\u2585\u2585\u2585\u2585\u2585\u2585, Shirveishagh Reiltys Ynnydagh, dod ee gra dy dooar y Co-chorp coyrle veih ny turneyryn oc, \u2585\u2585\u2585\u2585\u2585\u2585. Agh, veih screeuyn veih'n Chleragh-Balley, haink eh dy ve baghtal dy row shoh cooish jeh 'jeeagh y fer lhiats dou as jeeaghym y fer lhiams dhyt'."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-19",
+        "lhuirid": 101,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Mar 24 2004",
+        "ennym": "VERY FEW GAS INSTALLATIONS HAVE PROBLEMS",
+        "foEnnym": "Many Island residents have been expressing concern about rising costs of gas.",
+        "gaelg": [
+            "Foiljyn oddagh cur er costyssyn-gas dy ve ny syrjaghey, t'ad ry gheddyn ayns ny sloo na queig sy cheead jeh ny culleeyn-gas ta CORGI er scrutaghey. CORGI, shen y cohiangle ry hoi recortyssey adsyn ta cur stiagh culleeyn-gas ayns thieyn (Confederation for the Registration of Gas Installers).",
+            "Shimmey cummaltagh Manninagh ta gra dy vel ad boirit kyndagh rish y costys jeh gas, ta goll seose. Oltey jeh'n Chiare as Feed, \u2585\u2585\u2585\u2585\u2585\u2585, Caairliagh Oik Dellal Cairagh, hug eshyn faaue dy vel doilleeid ayn kyndagh rish y traastey-gas ayns Doolish. Dooyrt eh dy noddagh shen ve jummal gas, as foddee dy vel eh croo gaue. Hug eh coyrle da peiagh erbee ta boirit dy loayrt rish Oik Delllal Cairagh, ny rish CORGI, ny rish obbree-oikoil gas.",
+            "Ta stiureyder jeh CORGI gra dy lhisagh peiagh erbee lesh doilleeidyn loayrt roosyn, ga dy vel y scruteyr oc ayns Mannin er nyeeaghyn er un chullee as feed."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-20",
+        "lhuirid": 143,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Mar 24 2004",
+        "ennym": "PUBLIC ANAETHETISED OVER TAX LEGISLATION",
+        "foEnnym": "Treasury member \u2585\u2585\u2585\u2585\u2585\u2585 says this isn't true.",
+        "gaelg": [
+            "Ta cassid jeant noi'n Tashtey dy vel ad er chur y theay ny chadley bentyn rish y vree jeh slattys-keesh treeallit. Hooar y Billey Keesh Çheet-Stiagh (Lhiasaghey) e chied lhaih sy Choonseil Slattyssagh.",
+            "Mastey reddyn elley, ta treealtys ayn dy nhegin da sleih geeck final jeh lieh-cheead punt lurg Mean Fouyir daa veeilley as queig my vees ad cur stiagh fysseree-keesh anmagh.",
+            "Ta \u2585\u2585\u2585\u2585\u2585\u2585, oltey jeh'n Choonseil Slattyssagh, gra nagh vel y Tashtey cur ooilley yn bun da'n fer sy traid mychione yn aght veagh y slattys jannoo er. Agh \u2585\u2585\u2585\u2585\u2585\u2585, oltey son y Tashtey, t'eh gra nagh feer eh shen."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-21",
+        "lhuirid": 97,
+        "jeeaghitEr": true
     }
 ];
