@@ -331,5 +331,30 @@ let naightyn2004 = [
         "id": "#104-21",
         "lhuirid": 97,
         "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Mar 24 2004",
+        "ennym": "\u2585\u2585\u2585 CONSIDERING APPEAL",
+        "foEnnym": "\u2585\u2585\u2585\u2585\u2585\u2585 has tried to block plans for a long-wave radio station.",
+        "gaelg": "\u2585\u2585\u2585\u2585\u2585\u2585, voish Skyll Vreeshey, t'eh er phrowal dy lhiettal plannyn son stashoon-radio tonn liauyr ayns twoaie Vannin. Cha nel eh shickyr foast jean eh aghin ny dyn. Ren eh aghin roish shoh noi briwnys Oaseirys Çhellinsh dy chur kied-creeley da Creeley Eddyrashoonagh Ellan Vannin daa vlein er dy henney. Ga dy row yn aghin shen ceaut magh, t'eh foast smooinaghtyn jean eh prowal reesht.",
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-22",
+        "lhuirid": 60,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Mar 24 2004",
+        "ennym": "ISLAND SHOULD EMPHASISE STRONG POINTS",
+        "foEnnym": "The Isle of Man should make the most of its quality of life.",
+        "gaelg": [
+            "Lhisagh Mannin soiaghey mooar jeh'n whallid-vea eck (its quality of life), coardail rish Ard-Sheckteragh noa y Rheynn Turrysid as Soccar, \u2585\u2585\u2585\u2585\u2585\u2585. Gowee ish ynnyd \u2585\u2585\u2585\u2585\u2585\u2585 tra hig eh dy ve ny haaue ayns Mean Souree. Roish shoh, ta \u2585\u2585\u2585\u2585\u2585\u2585 er ve ny stiureyder jeh'n Phossan Shoprite. T'ee er nobbraghey ayns cooishyn-creck, margeeaght, as ard-reirey sy cherroo-mynchreck (retail sector).",
+            "Ta Benainshtyr \u2585\u2585\u2585 gra dy vel ee laccal Mannin dy ghoaill toshiaght dy hoiaghey mooar jeh ny reddyn lajer t'eck."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-23",
+        "lhuirid": 75,
+        "jeeaghitEr": true
     }
 ];
