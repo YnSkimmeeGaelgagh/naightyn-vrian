@@ -148,6 +148,7 @@ figcaption {
     margin-top: 1rem;
     font-size: 1rem;
     align-self: start;
+    user-select: none;
 }
 
 .cramman-back:hover {
