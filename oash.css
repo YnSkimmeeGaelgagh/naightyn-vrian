@@ -448,6 +448,15 @@ figcaption {
     display: none;
 }
 
+#cramman-mullagh {
+    visibility: hidden;
+    opacity: 0;
+    position: fixed;
+    right: 10px;
+    bottom: 10px;
+    transition: .6s ease;
+}
+
 @media screen and (max-width: 768px) {
     #div-skeeallyn {
         display: grid;
