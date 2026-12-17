@@ -151,11 +151,6 @@ figcaption {
     user-select: none;
 }
 
-.cramman-back:hover {
-    cursor: pointer;
-    background-color: lightgray;
-}
-
 #bar-mullagh {
     color: white;
     font-size: 1rem;
@@ -186,19 +181,11 @@ figcaption {
     justify-self: start;
 }
 
-#duillag-logo:hover {
-    cursor: pointer;
-}
-
 #kianglaghyn {
     justify-self: end;
     display: flex;
     gap: 1rem;
     user-select: none;
-}
-
-#kianglaghyn:hover {
-    cursor: pointer;
 }
 
 #div-ooilley {
@@ -223,10 +210,6 @@ figcaption {
     box-shadow: -2px 2px 3px rgba(0, 0, 0, 0.15);
     border: 1px solid grey;
     border-radius: 5px;
-}
-
-.cramman-reaghey:hover {
-    cursor: pointer;
 }
 
 #div-earrooyn {
@@ -305,13 +288,6 @@ figcaption {
     pointer-events: none;
 }
 
-.div-skeeal:hover {
-    cursor: pointer;
-    background-color: rgba(240, 240, 230, 1);
-    scale: 1.025;
-    padding: .5rem;
-}
-
 #saagh-icons {
     display: flex;
     flex-direction: row;
@@ -336,11 +312,6 @@ figcaption {
 .rollage-sauit::before {
     content: "★";
     color: var(--fockleyr-geayney);
-}
-
-.rollage:hover {
-    cursor: pointer;
-    color: lightgray;
 }
 
 .saagh-caslys-skeeal {
@@ -407,11 +378,6 @@ figcaption {
     transform: scale(.5);
 }
 
-.cramman-cloie:hover {
-    cursor: pointer;
-    filter: brightness(1.5);
-}
-
 .translation {
     display: none;
     font-weight: 600;
@@ -422,11 +388,6 @@ figcaption {
     margin-top: 1rem;
     margin-bottom: 1rem;
     border-radius: .25rem;
-}
-
-.translation:hover {
-    cursor: pointer;
-    background-color: lightgray;
 }
 
 .saagh-baarle {
@@ -481,5 +442,46 @@ figcaption {
 
     #fig-mychione {
         width: 150px;
+    }
+}
+
+@media (hover:hover) {
+    .cramman-back:hover {
+        cursor: pointer;
+        background-color: lightgray;
+    }
+
+    #duillag-logo:hover {
+        cursor: pointer;
+    }
+
+    #kianglaghyn:hover {
+        cursor: pointer;
+    }
+
+    .cramman-reaghey:hover {
+        cursor: pointer;
+    }
+
+    .div-skeeal:hover {
+        cursor: pointer;
+        background-color: rgba(240, 240, 230, 1);
+        scale: 1.025;
+        padding: .5rem;
+    }
+
+    .rollage:hover {
+        cursor: pointer;
+        color: lightgray;
+    }
+
+    .cramman-cloie:hover {
+        cursor: pointer;
+        filter: brightness(1.5);
+    }
+
+    .translation:hover {
+        cursor: pointer;
+        background-color: lightgray;
     }
 }
