@@ -459,6 +459,28 @@ function crooSkeeallyn (teksShirrey = "") {
         reaghSkeeallyn(null, divSkeeallyn, teksShirrey);
     soieEarrooyn();
     divOoilley.append(divSkeeallyn);
+    function crooCrammanMullagh () {
+        const crammanMullagh = document.createElement("div");
+            crammanMullagh.id = "cramman-mullagh";
+            crammanMullagh.classList.add("cramman-back");
+            crammanMullagh.textContent = "back to top";
+            crammanMullagh.addEventListener("click", () => window.scrollTo({
+                top: 0,
+                left: 0,
+                behavior: 'smooth'
+            }));
+        divOoilley.append(crammanMullagh);
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 400) {
+                crammanMullagh.style.visibility = "visible";
+                crammanMullagh.style.opacity = "1";
+            } else {
+                crammanMullagh.style.visibility = "hidden";
+                crammanMullagh.style.opacity = "0";
+            };
+        });
+    };
+    crooCrammanMullagh();
     document.body.append(divOoilley);
     if (shirrey) {
         const shollaneShirrey = document.getElementById("shollane-shirrey");
