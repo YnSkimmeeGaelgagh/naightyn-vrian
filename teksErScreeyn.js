@@ -466,11 +466,14 @@ function crooSkeeallyn (teksShirrey = "") {
                 crammanMullagh.id = "cramman-mullagh";
                 crammanMullagh.classList.add("cramman-back");
                 crammanMullagh.textContent = "back to top";
-                crammanMullagh.addEventListener("click", () => window.scrollTo({
-                    top: 0,
-                    left: 0,
-                    behavior: 'smooth'
-                }));
+                crammanMullagh.addEventListener("click", t => {
+                    window.scrollTo({
+                        top: 0,
+                        left: 0,
+                        behavior: 'smooth'
+                    });
+                    t.target.blur();
+                });
             saaghCrammanMullagh.append(crammanMullagh);
         divOoilley.append(saaghCrammanMullagh);
         window.addEventListener("scroll", () => {
