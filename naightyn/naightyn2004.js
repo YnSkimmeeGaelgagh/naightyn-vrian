@@ -259,6 +259,7 @@ let naightyn2004 = [
         "jeeaghitEr": true
     },
     {
+        "caslys": "caslyssyn/blood-donor.webp",
         "daayt": "Wed Mar 17 2004",
         "ennym": "WARNING TO BLOOD DONORS",
         "foEnnym": "People who've received a blood transfusion in the past 25 years will now be banned from being a donor in the Island.",
