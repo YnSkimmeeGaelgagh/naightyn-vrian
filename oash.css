@@ -201,6 +201,7 @@ figcaption {
 }
 
 #div-ooilley {
+    position: relative;
     max-width: var(--mw);
     padding: 1rem;
 }
@@ -448,13 +449,20 @@ figcaption {
     display: none;
 }
 
+#saagh-cramman-mullagh {
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
 #cramman-mullagh {
     visibility: hidden;
     opacity: 0;
     position: fixed;
-    right: 10px;
+    transform: translateX(-120%);
     bottom: 10px;
     transition: .6s ease;
+    width: 100px;
 }
 
 @media screen and (max-width: 768px) {
