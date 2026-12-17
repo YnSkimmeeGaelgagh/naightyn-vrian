@@ -333,6 +333,7 @@ let naightyn2004 = [
         "jeeaghitEr": true
     },
     {
+        "caslys": "caslyssyn/radio-station.webp",
         "daayt": "Wed Mar 24 2004",
         "ennym": "\u2585\u2585\u2585 CONSIDERING APPEAL",
         "foEnnym": "\u2585\u2585\u2585\u2585\u2585\u2585 has tried to block plans for a long-wave radio station.",
