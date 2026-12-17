@@ -356,5 +356,50 @@ let naightyn2004 = [
         "id": "#104-23",
         "lhuirid": 75,
         "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Mar 24 2004",
+        "ennym": "MORE CANDIDATES DECLARE",
+        "foEnnym": "Four more Douglas councillors have confirmed they'll seek re-election next month.",
+        "gaelg": [
+            "Ta kiare coonseilee elley ayns Doolish er veeraghey dy jean ad shassoo ayns ny reihyssyn y vee shoh çheet. Shoh ny kiare coonseilee vees fendeil ny soiagyn oc: \u2585\u2585\u2585\u2585\u2585\u2585, oltey son Ronney Derby rish ny shiaght bleeaney shoh chaie, reireyder-coonee livrey-ys postagh; \u2585\u2585\u2585\u2585\u2585\u2585, oltey son Ronney Noo Shorys rish ymmodee bleeantyn; \u2585\u2585\u2585\u2585\u2585\u2585, oltey son Ronney Murray, canteyder-coonee; as oltey elley son Ronney Murray - \u2585\u2585\u2585\u2585\u2585\u2585, ren goaill ynnyd e dooinney \u2585\u2585\u2585, nagh vel er mayrn, Mee Averil shoh chaie.",
+            "Olteynyn jeh Partee Obbraghys Vannin, \u2585\u2585\u2585\u2585\u2585\u2585, \u2585\u2585\u2585\u2585\u2585\u2585, y Lhiass-Veoir \u2585\u2585\u2585\u2585\u2585\u2585 as \u2585\u2585\u2585\u2585\u2585\u2585, t'ad er ghra hannah dy bee ad shassoo reesht.",
+            "Yn eear-veoir \u2585\u2585\u2585\u2585\u2585\u2585 as \u2585\u2585\u2585\u2585\u2585\u2585, oltey son Ronney Hill, cha bee ad shassoo.",
+            "Bee voteyryn reih coonseilee as barrantee ayns dy chooilley nane jeh ny kiare ardjyn as feed ta fo lughtyn-reill ynnydagh er y nah laa as feed Mee Averil."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-24",
+        "lhuirid": 139,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Apr 07 2004",
+        "ennym": "MANX GAS - MOTION FAILS",
+        "foEnnym": "\u2585\u2585\u2585\u2585\u2585\u2585 says the public will suffer if the issue of increased gas prices is not resolved.",
+        "gaelg": [
+            "\u2585\u2585\u2585\u2585\u2585\u2585, oltey jeh'n Chiare as Feed son Kione Droghad, t'eh gra dy bee yn theay surranse mannagh vees y chooish jeh priosyn mooadit son gas reaghit. V'eh er hirrey er Oik Dellal Cairagh ad dy scrutaghey ny priosyn shirrit ec Gas Vannin as dy chur magh ny veagh feddynit oc roish Jerrey Souree.",
+            "T'eh mollit dy ren e hreealtys sy Chiare as Feed failleil, agh t'eh lane shickyr dy nhegin cur laue gys y chooish."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-25",
+        "lhuirid": 71,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Apr 07 2004",
+        "ennym": "MINISTER WARNS AGAINST MANX GAS TAKE-OVER",
+        "foEnnym": "\u2585\u2585\u2585\u2585\u2585\u2585 says it would cost the Isle of Man a substantial amount of money.",
+        "gaelg": [
+            "\u2585\u2585\u2585\u2585\u2585\u2585, Shirveishagh-Tashtee Vannin, t'eh credjal dy beagh eh ny ghrogh eie dy jinnagh y reiltys goaill Gas Vannin harrish. S'cosoylagh dy bee treealtys ayns Tinvaal ayns Averil, agh ta Mainshtyr \u2585\u2585\u2585 credjal dy vel feme er yn Ellan dy ve feer chiarailagh roish smooinaghtyn er ashoonaghey myr aght d'eaysley doilleeidyn.",
+            "T'eh gra dy jinnagh eh costal Mannin argid dy liooar ec traa shegin dooin ve spaarailagh.",
+            "Ta Mainshtyr \u2585\u2585\u2585 gra dy nhegin da'n reiltys smooinaghtyn reesht."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-26",
+        "lhuirid": 72,
+        "jeeaghitEr": true
     }
 ];
