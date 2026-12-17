@@ -460,16 +460,19 @@ function crooSkeeallyn (teksShirrey = "") {
     soieEarrooyn();
     divOoilley.append(divSkeeallyn);
     function crooCrammanMullagh () {
-        const crammanMullagh = document.createElement("div");
-            crammanMullagh.id = "cramman-mullagh";
-            crammanMullagh.classList.add("cramman-back");
-            crammanMullagh.textContent = "back to top";
-            crammanMullagh.addEventListener("click", () => window.scrollTo({
-                top: 0,
-                left: 0,
-                behavior: 'smooth'
-            }));
-        divOoilley.append(crammanMullagh);
+        const saaghCrammanMullagh = document.createElement("div");
+            saaghCrammanMullagh.id = "saagh-cramman-mullagh";
+            const crammanMullagh = document.createElement("div");
+                crammanMullagh.id = "cramman-mullagh";
+                crammanMullagh.classList.add("cramman-back");
+                crammanMullagh.textContent = "back to top";
+                crammanMullagh.addEventListener("click", () => window.scrollTo({
+                    top: 0,
+                    left: 0,
+                    behavior: 'smooth'
+                }));
+            saaghCrammanMullagh.append(crammanMullagh);
+        divOoilley.append(saaghCrammanMullagh);
         window.addEventListener("scroll", () => {
             if (window.scrollY > 400) {
                 crammanMullagh.style.visibility = "visible";
