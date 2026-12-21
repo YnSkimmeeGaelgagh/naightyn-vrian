@@ -32,7 +32,7 @@ let naightyn2001 = [
         "chyndaays": "Peddyr Crellin",
         "baarle": [
             "Jurby Commissioners want greater speed in carrying out a proposal to begin an IT village at Jurby, with houses and a business park.",
-            "Plans by businessman \u2585\u2585\u2585\u2585\u2585\u2585 have received the commissioners' approval, but the Chairman of the local board, \u2585\u2585\u2585\u2585\u2585\u2585, says that the Department of Local Governent and the Environment have not worked keenly enough on the plans. Mr \u2585\u2585\u2585 says that the revival of Jurby is vital, and he believes that attention must be given to these plans quickly."
+            "Plans by businessman \u2585\u2585\u2585\u2585\u2585\u2585 have received the commissioners' approval, but the Chairman of the local board, \u2585\u2585\u2585\u2585\u2585\u2585, says that the Department of Local Governent and the Environment has not worked keenly enough on the plans. Mr \u2585\u2585\u2585 says that the revival of Jurby is vital, and he believes that attention must be given to these plans quickly."
         ],
         "id": "#101-1",
         "lhuirid": 86,
