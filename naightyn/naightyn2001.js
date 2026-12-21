@@ -225,7 +225,7 @@ let naightyn2001 = [
         "baarle": [
             "The census will be held in the Isle of Man as it was originally organised, even though there are difficulties due to foot and mouth disease in the United Kingdom. Those who are organising the census will be posting a lot of forms to farms and country houses, in place of delivering them by hand. When the forms are completed, country residents will post them back.",
             "The administrator of the census, \u2585\u2585\u2585\u2585\u2585\u2585, says that the census does not need to be postponed due to fear of foot and mouth disease. But he admits that it is harder to organise a census.",
-            "The night of the census is the twenty-ninth of April, the same night as the United Kingdom. As well as this, there is no proposal to postpone the census over there."
+            "The night of the census is the twenty-ninth of April, the same night as the United Kingdom. So far, there is no proposal to postpone the census over there."
         ],
         "id": "#101-11",
         "lhuirid": 135,
