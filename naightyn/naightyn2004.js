@@ -403,5 +403,53 @@ let naightyn2004 = [
         "id": "#104-26",
         "lhuirid": 72,
         "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Apr 07 2004",
+        "ennym": "REVIEW OF PORT ST MARY COMMISSIONERS",
+        "foEnnym": "An independent review highlights a number of errors.",
+        "gaelg": [
+            "Aareayrtys jeh Barrantee Phurt le Moirrey, t'eh soilshaghey kuse dy varranyn syn aght va'n lught-reill gobbraghey, coardail rish \u2585\u2585\u2585\u2585\u2585\u2585, oltey jeh'n Chiare as Feed son Rosien. Va Mainshtyr \u2585\u2585\u2585 loayrt lurg da v'er ngeddyn coip jeh tuarastyl liorish coontysseyryn \u2585\u2585\u2585\u2585\u2585\u2585 mychione stayd argidoil y lught-reill ynnydagh.",
+            "Y vee shoh çheet, nee brialtys goaill toshiaght mychione yn aght ren ny barrantee croo baarney argidoil jeh daa cheead, tree feed as queig-jeig meeilley punt eddyr nuy cheead jeig, kiare feed as nuy-jeig, as daa veeilley as jees.",
+            "Ta Mainshtyr \u2585\u2585\u2585 boirit ec y tuarastyl hene, as er yn oyr nagh dooar ooilley ny yeearreyderyn ayns reihys ny barrantee y vee shoh, nagh dooar ad coip jeh'n tuarastyl."
+        ],
+        "chyndaays": "Peddyr Crellin",
+        "baarle": [
+            "A review of Port St. Mary Commissioners is revealing a few mistakes in the way the authority works, according to \u2585\u2585\u2585\u2585\u2585\u2585, MHK for Rushen. Mr \u2585\u2585\u2585 was speaking after getting a copy of a report by accountants \u2585\u2585\u2585\u2585\u2585\u2585 about the financial state of the local authority.",
+            "Next month, an enquiry will start regarding the way the commissioners created a fiscal deficit of five thousand, two hundred and sixty pounds between 1999 and 2002.",
+            "Mr \u2585\u2585\u2585 is concerned by the report itself, and because not all the candidates in the commissioners' election this month received a copy of the report."
+        ],
+        "id": "#104-27",
+        "lhuirid": 108,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Apr 07 2004",
+        "ennym": "FISH PRODUCERS LACK CONFIDENCE IN MINISTER",
+        "foEnnym": "There is dismay at the phasing out of the Fishing Vessel Support Scheme.",
+        "gaelg": [
+            "Ta Sheshaght Troareyryn-Eeastee Vannin (Manx Fish Producers Association) er screeu gys olteynyn jeh'n Chiare as Feed as jeh'n Choonseil Slattyssagh dy hoilshaghey ard-imnea dy vel ad geddyn rey rish Skeym-Pohlldal Siyn-Eeastee (Fishing Vessel Support Scheme).",
+            "T'ad gra dy vel shoh dy bollagh noi polasee yn reiltys. Agh ta'n Shirveishagh Eeastagh, \u2585\u2585\u2585\u2585\u2585\u2585, er nyiooldey cuirrey dy heet gys çhaglym marish olteynyn y Çheshaght. Ard-Sheckteragh Sheshaght Troareyryn-Eeastee Vannin, \u2585\u2585\u2585\u2585\u2585\u2585, v'eh inshit da nagh vel y briwnys yn-varganey (negotiable)."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-28",
+        "lhuirid": 71,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Apr 07 2004",
+        "ennym": "AWARD TO STUDENT FESTIVAL DIRECTOR",
+        "foEnnym": "\u2585\u2585\u2585\u2585\u2585\u2585 has been awarded the Sword of State.",
+        "gaelg": [
+            "Ta'n Cliwe jeh Steat er ny briwnys da \u2585\u2585\u2585\u2585\u2585\u2585, Stiureyder Feailley-Spoyrt ny Studeyryn. Hooar eh yn onnor shoh veih'n Çhirveishagh Turrysid, \u2585\u2585\u2585\u2585\u2585\u2585, as yn 'eailley kelloorey (celebrating) e feedoo kione-bleeaney (anniversary).",
+            "Ta'n Cliwe jeh Steat goll er giootal da peiagh son ard-nhee ta jeant echey/eck. Neayr's y vlein nuy cheead jeig, kiare feed as queig, ta ny shlee na jeih as feed meeilley studeyr veih ny shlee na tree feed ollooscoill er chur shilley er Mannin son yn 'eailley, co-hirrey ayns queig as feed spoyrt anchasley.",
+            "Ren Mainshtyr \u2585\u2585\u2585 moylley Mainshtyr \u2585\u2585\u2585 son y slane-jeeanid echey as ny reddyn t'eh er chooilleeney. Chammah as shen, hug Mainshtyr \u2585\u2585\u2585 cooinaghtaneyn da Fir Co-oardaghey Spoyrt ren goaill ayrn syn 'eailley."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-29",
+        "lhuirid": 112,
+        "jeeaghitEr": true
     }
 ];
