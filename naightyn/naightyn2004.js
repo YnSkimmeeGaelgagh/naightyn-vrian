@@ -451,5 +451,20 @@ let naightyn2004 = [
         "id": "#104-29",
         "lhuirid": 112,
         "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Apr 21 2004",
+        "ennym": "PORT ST MARY COMMISSIONERS' ACCOUNTS REVIEW HAS NOT BEEN REFERRED TO THE POLICE",
+        "foEnnym": "It's not up to the government to instigate police investigations.",
+        "gaelg": [
+            "Y Shirveishagh Reiltys Ynnydagh as y Çhymmyltaght, \u2585\u2585\u2585\u2585\u2585\u2585, t'ee gra nagh vel e rheynn er chur ny hooar \u2585\u2585\u2585\u2585\u2585\u2585 magh da ny meoiryn-shee. Ren \u2585\u2585\u2585\u2585\u2585\u2585 aareayrtys as ad scrutaghey coontyssyn Varrantee Phurt le Moirrey.",
+            "Chroo yn lught-reill ynnydagh baarney argidoil jeh daa cheead, tree feed as queig-jeig meeilley punt eddyr nuy cheead jeig, kiare feed as hoght-jeig as daa veeilley as jees. Ren yn aareayrtys soilshaghey kuse dy varranyn syn aght va'n lught-reill gobbraghey.",
+            "Agh, as ish freggyrt feysht ayns Tinvaal veih \u2585\u2585\u2585\u2585\u2585\u2585, oltey jeh'n Chiare as Feed son Rosien, dooyrt \u2585\u2585\u2585\u2585\u2585\u2585 nagh vel eh er y rheynn eck dy chur brialtyssyn meoiryn-shee fo raad. Ta'n lheid dy ve jeant ocsyn as lhiassaghyn jeant noi oc, my t'ad smooinaghtyn dy vel shen cooie."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-30",
+        "lhuirid": 121,
+        "jeeaghitEr": true
     }
 ];
