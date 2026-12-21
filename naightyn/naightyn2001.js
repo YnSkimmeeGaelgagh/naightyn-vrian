@@ -268,7 +268,7 @@ let naightyn2001 = [
             "In March, it was colder but sunnier than it is usually in an average month, according to information from the Met Office.",
             "The average temperature in the month was 5.5 degrees Celsius, 0.6 under the long-term average. On the first day of the month, the temperature fell to -9 Celsius, the lowest ground temperature recorded in March since 1958.",
             "The sun shined for 155 hours in the month  - that is 30% more than the average. This was the sunniest March in 19 years.",
-            "The rainfall as windspeed were close to the averages. There were gales on two days, and it snowed on three days."
+            "The rainfall and windspeed were close to the averages. There were gales on two days, and it snowed on three days."
         ],
         "id": "#101-13",
         "lhuirid": 125,
