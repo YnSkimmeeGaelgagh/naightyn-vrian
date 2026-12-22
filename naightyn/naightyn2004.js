@@ -424,6 +424,7 @@ let naightyn2004 = [
         "jeeaghitEr": true
     },
     {
+        "caslys": "caslyssyn/fishing-trawlers.webp",
         "daayt": "Wed Apr 07 2004",
         "ennym": "FISH PRODUCERS LACK CONFIDENCE IN MINISTER",
         "foEnnym": "There is dismay at the phasing out of the Fishing Vessel Support Scheme.",
