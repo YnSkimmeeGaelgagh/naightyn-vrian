@@ -171,7 +171,7 @@ let naightyn2001 = [
         "chyndaays": "Peddyr Crellin",
         "baarle": [
             "The Department of Local Government and the Environment is seeking planning permission for things relating to the incinerator that were not in the fundamental design. The department is seeking planning permission for these 'Reserve Matters' because they could not be certified until the detailed design of the incinerator was done.",
-            "These reserve matters are important. They include placing and designing the buildings, the roads for reaching the buildings, designing the country around, schemes for keeping control of things coming out from the incinerator (gases and liquids), and what to do when the incinerator no longer runs.",
+            "These reserve matters are important. They include placing and designing the buildings, the roads for reaching the buildings, designing the country around, schemes for keeping control of materials coming out from the incinerator (gases and liquids), and what to do when the incinerator no longer runs.",
             "The project-team says that the reserve matters will improve things. They say that they have given attention to those who are worried, especially to those who are worried about the way the incinerator will look.",
             "The Department of Local Government and the Environment says strongly that these matters do not relate in any way to inquiry that will begin this Tuesday coming. This inquiry will deal with the way the incinerator will be operated.",
             "People can complain about the reserve matters, or give their opinions, before midday, 19th April."
