@@ -466,5 +466,50 @@ let naightyn2004 = [
         "id": "#104-30",
         "lhuirid": 121,
         "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Apr 21 2004",
+        "ennym": "MANX GAS ANNOUNCES PRICE REDUCTION",
+        "foEnnym": "The Managing Director of Manx Gas is looking forward to a period of price stability.",
+        "gaelg": [
+            "Ta Gas Vannin er vockley dy bee yn costys jeh gas dooghyssagh giarrit son y trass cheayrt mleeaney. Veih Jecrean y chied laa as feed Mee Averil, hed y costys sheese liorish 0.068 ping y kilowatt.",
+            "Shen y naight as \u2585\u2585\u2585\u2585\u2585\u2585, Caairliagh Oik Dellal Cair, er çhee shirrey er Tinvaal ad dy chur bing reiht er bun d'eddyn magh vod y reiltys goaill Gas Vannin harrish liorish Lught-Reill Lectraghys Manninagh. Ta Mainshtyr \u2585\u2585\u2585 gra dy vel custymeyryn-gas ennagh er neeck tree feed ny tree feed as jeih ny smoo neayr's y caghlaa gys gas dooghyssagh ec y toshiaght jeh'n vlein.",
+            "\u2585\u2585\u2585\u2585\u2585\u2585, y Stiureyder-Reirey jeh Gas Vannin, t'eh gra dy vel eh jeeaghyn roish gys traa vees priosyn shassooagh."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-31",
+        "lhuirid": 113,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Apr 21 2004",
+        "ennym": "MLC CLAIMS CORPORATION SOUGHT £5 MILLION FOR VILLA MARINA",
+        "foEnnym": "\u2585\u2585\u2585\u2585\u2585\u2585 wants to know the total cost to rate payers.",
+        "gaelg": [
+            "Va Co-chorp Ghoolish shirrey seose dys queig millioon punt myr cooilleeney son y Villa Marina. Shen yn aggyrt ec \u2585\u2585\u2585\u2585\u2585\u2585, oltey jeh'n Choonseil Slattyssagh. Ta daa 'eysht mychione shoh currit er y voayrd echey ayns Tinvaal yn çhiaghtin shoh.",
+            "Hooar y reiltys y Villa veih Co-chorp Ghoolish kiare bleeaney er dy henney. Ny s'leaie yn vee shoh, lurg argane liauyr, v'eh coardit dy voghe y Co-chorp shiaght cheead dy lieh meeilley punt myr cooilleeney. Ta Mainshtyr \u2585\u2585\u2585 laccal feddyn magh quoid vees eeckit ec eeckeyderyn keeshyn-balley. As shirree eh dy vow yn Co-chorp oardagh dy ghra quoi hug coyrle daue mychione yn aggyrt-cooilleeney.",
+            "\u2585\u2585\u2585\u2585\u2585\u2585, fer-toshee Cho-chorp Ghoolish, t'eh er ghra nagh row eh foaysagh da eeckeyderyn keeshyn-balley dy hirrey tooilley cooilleeney son y Villa Marina. Coardail rishyn, yn argid hooar y Co-chorp, v'eh mie dy liooar. Cha nel eh credjal dy vel feme er tooilley feyshtyn ayns Tinvaal."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-32",
+        "lhuirid": 140,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed Apr 21 2004",
+        "ennym": "THE FUTURE OF PORT ERIN MARINE BIOLOGICAL STATION REMAINS UNCERTAIN",
+        "foEnnym": "The Chief Minister has again stated he's not prepared to betray confidentiality.",
+        "gaelg": [
+            "\u2585\u2585\u2585\u2585\u2585\u2585, yn Ard-Shirveishagh, t'eh er ghra reesht nagh vel eh arryltagh folliaghtaght y vrah ec y traa t'ayn bentyn rish resoonaghtyn lesh Ollooscoill Lerpoyll mychione y Stashoon Bea-oaylleeaght Varrey ayns Purt Çhiarn sy traa ry heet.",
+            "\u2585\u2585\u2585\u2585\u2585\u2585, oltey jeh'n Chiare as Feed son Rosien, v'eh er hirrey cosoylaght eddyr y costys jeh studeyr ec y Stashoon, as studeyr ec Scoill Dellal Eddyrashoonagh.",
+            "Agh dooyrt Mainshtyr \u2585\u2585\u2585 nagh dod y jees goll er cosoylaghey."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-33",
+        "lhuirid": 70,
+        "jeeaghitEr": true
     }
 ];
