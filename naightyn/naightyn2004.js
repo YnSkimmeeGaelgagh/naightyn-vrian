@@ -546,7 +546,7 @@ let naightyn2004 = [
     {
         "daayt": "Wed May 05 2004",
         "ennym": "CHIEF MINISTER UNHAPPY WITH LINE OF QUESTIONING",
-        "foEnnym": "Mr \u2585\u2585\u2585 says although Mr \u2585\u2585\u2585 is within his rights to ask suchquestions, they are completely unjustified.",
+        "foEnnym": "Mr \u2585\u2585\u2585 says although Mr \u2585\u2585\u2585 is within his rights to ask such questions, they are completely unjustified.",
         "gaelg": [
             "Ta'n Ard-Shirveishagh, \u2585\u2585\u2585\u2585\u2585\u2585, er ghra dy vel eh mollit liorish y sorçh d'eyshtyn t'eh geddyn veih \u2585\u2585\u2585\u2585\u2585\u2585, e cho-oltey jeh'n Chiare as Feed son Kione Droghad. Sy Chiare as Feed, ayns feysht screeut, ren Mainshtyr \u2585\u2585\u2585 çheet er yeearreydys jeant ec Mainshtyr as Benainshtyr \u2585\u2585\u2585 gys y Rheynn Turrysid as Soccar son cooney argidoil fo'n skeym Lhiasaghey-Turrysid.",
             "Hooar ad bunnys kiare as daeed meeilley punt son Thie-Goaldee Valley Cain. Va Mainshtyr \u2585\u2585\u2585 geearree feddyn magh c'red va jeant ec yn Ard-Shirveishagh d'ockley shoh ayns resoonaghtyn as feyshtyn Tinvaal mychione lhiasaghey-turrysid.",
