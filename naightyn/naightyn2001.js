@@ -303,7 +303,7 @@ let naightyn2001 = [
     },
     {
         "daayt": "Wed Apr 04 2001",
-        "ennym": "Heads Employment Services",
+        "ennym": "\u2585\u2585\u2585 Employment Services",
         "foEnnym": "The question of the rights of workers at the new hospital has been raised.",
         "gaelg": [
             "Ta'n Oltey jeh'n Chiare as Feed son Doolish Twoaie, \u2585\u2585\u2585\u2585\u2585\u2585, briaght feyshtyn mychione ny cairyn-failley jeh coonreyderyn lectragh ta gobbraghey ec y thie-lheihys noa. Chammah as shen, t'eh briaght mychione skeealyn dy vel noidys ayn noi obbreeyn ta nyn olteynyn jeh sheshaghtyn-keirdee.",
