@@ -512,5 +512,50 @@ let naightyn2004 = [
         "id": "#104-33",
         "lhuirid": 70,
         "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed May 05 2004",
+        "ennym": "MOUNT MURRAY INQUIRY FEES",
+        "foEnnym": "The total spent on the inquiry is just over a million pounds to date.",
+        "gaelg": [
+            "Ta bunnys lieh-villioon punt er ny eeck da \u2585\u2585\u2585\u2585\u2585\u2585, yn caairliagh jeh Commishoon-Brialtys Chronk Murray son yn obbyr echey sy ronsaght. Ayns y Chiare as Feed jea, dooyrt \u2585\u2585\u2585\u2585\u2585\u2585, yn Ard-Shirveishagh, dy row ad er neeck kiare cheead, shey-jeig as daeed meeilley punt da Mainshtyr \u2585\u2585\u2585 neayr's Mee Averil daa veeilley as jees. Va'n daa oltey elley jeh'n Chommishoon er ngeddyn tree feed as shiaght meeilley punt as shey-jeig as daeed meeilley punt. Ren troailt-aer as taillaghyn thie-oast costal beggan ny sloo na lieh-cheead meeilley son y troor.",
+            "Deeck ad kiare as feed meeilley punt da Co-chorp Ghoolish d'ailley Shamyryn Strah Allan son queig laa as daeed. As deeck ad beggan ny sloo na tree meeilley as shiaght cheead punt son taillaghyn-taksee.",
+            "Er lhimmey jeh'n argid eeckit da Mainshtyr \u2585\u2585\u2585, taillaghyn eeckit da profeshoonee, scrudeyryn as sleih elley, v'ad shen y costys smoo - tree cheead as lieh-cheead meeilley punt. Ooilley cooidjagh, ta'n brialtys er chostal beggan ny shlee na millioon punt choud as shoh."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-34",
+        "lhuirid": 155,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed May 05 2004",
+        "ennym": "EU LEGISLATION PROVOKES DEBATE IN LEGISLATIVE COUNCIL",
+        "foEnnym": "\u2585\u2585\u2585\u2585\u2585\u2585 wanted it to be sent to a select committee.",
+        "gaelg": [
+            "Slattys noa, oddagh sheeyney kiangley Vannin lesh yn Unnaneys Oarpagh fo Protocol Tree dy ghoaill stiagh ny jeih cheeraghyn noa, va chied lhaih arreydagh currit da sy Choonseil Slattyssagh. Ta Billey yn Unnaneys Oarpagh (Lhiggey Stiagh) fo churrym y Turneyr Theayagh, \u2585\u2585\u2585\u2585\u2585\u2585, ren gra dy vel eh baghtal as jeeragh.",
+            "Agh va \u2585\u2585\u2585\u2585\u2585\u2585, oltey jeh'n Choonseil Slattyssagh, laccal cur eh da bing reiht. Dooyrt Mainshtyr \u2585\u2585\u2585 dy row meechoardail leighoil eddyr y Turneyr Theayagh as Cleragh Tinvaal mychione bree yn leigh. Haghyr shen tra va'n Chiare as Feed er çhee resooney yn billey. Hoilsee screeunyn eddyr Mainshtyr \u2585\u2585\u2585 as Mainshtyr \u2585\u2585\u2585 dy row mee choardail lajer ayn. Kyndagh rish shen, dooyrt Mainshtyr \u2585\u2585\u2585 dy row eh shirrey toilley fys roish my dod eh jannoo briwnys mychione y billey.",
+            "Cha row un aigney ec y Choonseil Slattyssagh er y chooish, as va'n vote-reaghee ec yn Eaghtyrane, \u2585\u2585\u2585\u2585\u2585\u2585. Dooyrt eh dy smooinee eshyn nagh lhisagh eh ve currit da bing reiht ec y traa v'ayn. Veagh caa ayn shen y yannoo ec traa y nah lhaih, na eer ec keim ny h-oltyn (the clauses stage). Hooar y billey pohlldal lesh un aigney ec y chied lhaih."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-35",
+        "lhuirid": 183,
+        "jeeaghitEr": true
+    },
+    {
+        "daayt": "Wed May 05 2004",
+        "ennym": "CHIEF MINISTER UNHAPPY WITH LINE OF QUESTIONING",
+        "foEnnym": "Mr \u2585\u2585\u2585 says although Mr \u2585\u2585\u2585 is within his rights to ask suchquestions, they are completely unjustified.",
+        "gaelg": [
+            "Ta'n Ard-Shirveishagh, \u2585\u2585\u2585\u2585\u2585\u2585, er ghra dy vel eh mollit liorish y sorçh d'eyshtyn t'eh geddyn veih \u2585\u2585\u2585\u2585\u2585\u2585, e cho-oltey jeh'n Chiare as Feed son Kione Droghad. Sy Chiare as Feed, ayns feysht screeut, ren Mainshtyr \u2585\u2585\u2585 çheet er yeearreydys jeant ec Mainshtyr as Benainshtyr \u2585\u2585\u2585 gys y Rheynn Turrysid as Soccar son cooney argidoil fo'n skeym Lhiasaghey-Turrysid.",
+            "Hooar ad bunnys kiare as daeed meeilley punt son Thie-Goaldee Valley Cain. Va Mainshtyr \u2585\u2585\u2585 geearree feddyn magh c'red va jeant ec yn Ard-Shirveishagh d'ockley shoh ayns resoonaghtyn as feyshtyn Tinvaal mychione lhiasaghey-turrysid.",
+            "Ga dy vel y chair ec Mainshtyr \u2585\u2585\u2585 dy vriaght lheid y feysht, ta Mainshtyr \u2585\u2585\u2585 gra, cha nel oyr erbee ayn shen y vriaght."
+        ],
+        "chyndaays": "",
+        "baarle": "",
+        "id": "#104-36",
+        "lhuirid": 109,
+        "jeeaghitEr": true
     }
 ];
