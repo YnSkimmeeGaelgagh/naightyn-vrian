@@ -215,8 +215,8 @@ let naightyn2001 = [
         ],
         "chyndaays": "",
         "baarle": [
-            "The ****** of Tynwald, Professor \u2585\u2585\u2585, will fly to Kiev tomorrow to give advice to the ****** about ****** laws.",
-            "At the current time, the legal ****** of the Ukranian Government includes laws relating to financial services, as well as a law to begin electronic business. Professor \u2585\u2585\u2585 is working internationally as an advisor to the public and private sectors. He believes that there will be beneficial opportunities for the Isle of Man after a while. He thinks that it is important that such opportunities come forth under the control of the ****** good laws, and in an environment that is well governed."
+            "The Clerk of Tynwald, Professor \u2585\u2585\u2585, will fly to Kiev tomorrow to give advice to the Ministry of Justice in the Ukraine about drafting laws.",
+            "At the current time, the legal programme of the Ukranian Government includes laws relating to financial services, as well as a law to begin electronic business. Professor \u2585\u2585\u2585 is working internationally as an advisor to the public and private sectors. He believes that there will be beneficial opportunities for the Isle of Man after a while. He thinks that it is important that such opportunities come forth under the control of the very latest laws, and in an environment that is well governed."
         ],
         "id": "#101-10",
         "lhuirid": 107,
