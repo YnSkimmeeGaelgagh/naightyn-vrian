@@ -197,7 +197,8 @@ let naightyn2001 = [
             "The \u2585\u2585\u2585 Tribunal in Ireland has heard about the way the manager of a bank in London helped a former Irish politician, \u2585\u2585\u2585\u2585\u2585\u2585, to open a bank account with \u2585\u2585\u2585 in the Isle of Man. \u2585\u2585\u2585\u2585\u2585\u2585 is accused of taking a bribe for planning decisions in Ireland.",
             "In the 80s, they say that \u2585\u2585\u2585 received around one hundred thousand pounds for 'helping with' planning matters. \u2585\u2585\u2585 was a big friend of \u2585\u2585\u2585\u2585\u2585\u2585, who was once the Taoiseach.",
             "\u2585\u2585\u2585\u2585\u2585\u2585, who was once a government minister, says that he moved money from the Isle of Man to London. But \u2585\u2585\u2585\u2585\u2585\u2585 denies that \u2585\u2585\u2585 had a bank account in his branch in the English capital.",
-            "The court could not find papers to confirm that \u2585\u2585\u2585\u2585\u2585\u2585 was telling the truth, but they found out that money was moved from his Manx account to the branch in London. People say that \u2585\u2585\u2585 hid illicit funds in the Isle of Man."
+            "The court could not find papers to confirm that \u2585\u2585\u2585\u2585\u2585\u2585 was telling the truth, but they found out that money was moved from his Manx account to the branch in London.",
+            "People say that \u2585\u2585\u2585 hid illicit funds in the Isle of Man."
         ],
         "id": "#101-9",
         "lhuirid": 170,
@@ -213,7 +214,10 @@ let naightyn2001 = [
             "Ec y traa t'ayn, ta claare slattyssagh y Reiltys Ookraanagh goaill stiagh slattyssyn bentyn da shirveishyn argidoil, chammah as leigh dy chur dellal lectraneagh er e hoshiaght. Ta'n Olloo \u2585\u2585\u2585 gobbraghey dy h-eddyrashoonagh myr fer-coyrlee da ny kerrooyn theayagh as preevaadjagh. T'eh credjal dy bee caaghyn foaysagh ry gheddyn son Mannin lurg tammylt. T'eh smooinaghtyn dy vel eh scanshoil dy vel lheid ny caaghyn shen çheet rish fo'n smaght jeh slattyssyn jeianagh mie, as ayns çhymmyltaght ta goll er reill dy mie."
         ],
         "chyndaays": "",
-        "baarle": "",
+        "baarle": [
+            "The ****** of Tynwald, Professor \u2585\u2585\u2585, will fly to Kiev tomorrow to give advice to the ****** about ****** laws.",
+            "At the current time, the legal ****** of the Ukranian Government includes laws relating to financial services, as well as a law to begin electronic business. Professor \u2585\u2585\u2585 is working internationally as an advisor to the public and private sectors. He believes that there will be beneficial opportunities for the Isle of Man after a while. He thinks that it is important that such opportunities come forth under the control of the ****** good laws, and in an environment that is well governed."
+        ],
         "id": "#101-10",
         "lhuirid": 107,
         "jeeaghitEr": true
@@ -288,8 +292,11 @@ let naightyn2001 = [
             "Ayns y Reeriaght Unnaneyssit, ta ny brishaghyn-magh jeh'n ghorley crubbane as beeal er roshtyn thousane, bunnys. Ayns Mannin, ta loayrtagh son y Rheynn Eirinys, \u2585\u2585\u2585\u2585\u2585\u2585, er veeraghey dy vel plannyn ayn cour geddyn rey rish ny kirp varroo jeh beiyn my vees y red smessey taghyrt - y gorley çheet gys Mannin.",
             "Ayns y Reeriaght Unnaneyssit, she lostey y saase smoo cadjin dy gheddyn rey rish beiyn marrooit. Agh ayns Mannin, ta \u2585\u2585\u2585\u2585\u2585\u2585 gra dy beagh eh ny smoo cooie dy oanluckey ny conveyrt. Ta skimmeeyn aarloo hannah son lheid y red."
         ],
-        "chyndaays": "",
-        "baarle": "",
+        "chyndaays": "Peddyr Crellin",
+        "baarle": [
+            "In the United Kingdom, the outbreaks of foot and mouth disease have reached a thousand, almost. In the Isle of Man, a spokesperson for the Department of Agriculture, \u2585\u2585\u2585\u2585\u2585\u2585, has pieced together that there are plans for disposing of the remains of animals if the worst happens - the disease comes to the Isle of Man.",
+            "In the United Kingdom, burning is the most common method to dispose of dead animals. But in the Isle of Man, \u2585\u2585\u2585\u2585\u2585\u2585 says that it would be more appropriate to bury the carcases. Teams are already prepared to do just that."
+        ],
         "id": "#101-14",
         "lhuirid": 94,
         "jeeaghitEr": true
@@ -303,8 +310,12 @@ let naightyn2001 = [
             "\u2585\u2585\u2585\u2585\u2585\u2585 veih \u2585\u2585\u2585\u2585\u2585\u2585, ny \u2585\u2585\u2585\u2585\u2585\u2585, ta eshyn gra nagh vel eh toiggal bun feyshtyn Vainshtyr \u2585\u2585\u2585. Ta Mainshtyr \u2585\u2585\u2585 gra nagh vel fer erbee jeh'n skimmee echey er nimraa red erbee rishyn mychione ny cooishyn shoh. T'eh gra nagh vel y colught er nyannoo red erbee aggairagh as dy vel eh goltaghey olteynyn jeh sheshaghtyn-keirdee.",
             "Ec y traa cheddin, ta Sheshaght-Cheirdee ny h-Obbreeyn Cadjin as Arraghey er ngoaill y chooish ayns laue. \u2585\u2585\u2585\u2585\u2585\u2585, y Reagheyder Tarrooghyssagh Ardjynagh, t'eh er ngoaill ayrn ayns strane dy haglymyn marish obbreeyn, bentyn rish ny cooishyn shoh."
         ],
-        "chyndaays": "",
-        "baarle": "",
+        "chyndaays": "Peddyr Crellin",
+        "baarle": [
+            "The MHK for Douglas North, \u2585\u2585\u2585\u2585\u2585\u2585, is asking questions about the employment-rights of electrical contractors who are working at the new hospital. Additionally, he is asking about reports that there is animosity towards workers who are members of trade unions.",
+            "\u2585\u2585\u2585\u2585\u2585\u2585 from \u2585\u2585\u2585\u2585\u2585\u2585, or \u2585\u2585\u2585\u2585\u2585\u2585, says that he doesn't understand the basis of Mr \u2585\u2585\u2585's questions. Mr \u2585\u2585\u2585 says that nobody from his team has mentioned anything to him about these matters. He says that the company has not done anything wrong and that he salutes members of the trade unions.",
+            "At the same time, the Transport and General Workers' Union has taken the matter in hand. \u2585\u2585\u2585\u2585\u2585\u2585, the Regional Industrial Administrator, has taken part in a series of meetings with workers, pertaining to this matter."
+        ],
         "id": "#101-15",
         "lhuirid": 141,
         "jeeaghitEr": true
